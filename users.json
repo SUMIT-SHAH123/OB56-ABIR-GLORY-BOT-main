@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "81b694bc572f4ffd1321585b58b51a96a4b15611c132b3bd14daece5256a9ebf",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1798637704.684037
+  },
+  "sumx": {
+    "password": "0488c90ec3e9b8fd3c9e9172150267c55c224fbbc150ecb1f359603391c04dbe",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1798637752.7860172
+  }
+}

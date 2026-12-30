@@ -1,0 +1,31 @@
+/* SUM X console */
+:root{--bg:#101512;--bg2:#171e19;--card:linear-gradient(145deg,#202a23,#171e19);--glass:#1a231d;--line:rgba(174,205,177,.17);--line2:rgba(173,235,105,.32);--cyan:#b9ef73;--violet:#8ad6ae;--indigo:#63aa8a;--mint:#72dda8;--text:#f0f5ed;--dim:#afbdaf;--muted:#839486;--grad:linear-gradient(120deg,#b9ef73,#72dda8);--amber:#f2cc79}
+html,body{background:#101512;color:var(--text)}
+body::before,body::after{background:#659d50;opacity:.13;filter:blur(110px);animation:none}
+.brand-name,.tb-brand,.shimmer-brand,.intro-kicker{font-family:Inter,Segoe UI,Arial,sans-serif;letter-spacing:1.5px}
+.shimmer-brand{background:none;color:var(--text);-webkit-text-fill-color:currentColor;animation:none}
+.logo-orbit{background:#26372a;border:1px solid #557848;border-radius:16px;animation:none;box-shadow:none}
+.logo-orbit::before,.logo-orbit::after{display:none}
+.logo-inner,.logo-fallback{background:#1b291d;color:var(--cyan)}
+.topbar,.top{background:#19211cf2;border-color:var(--line)}
+.card,.panel,.guild-card,.stat,.clan-hero,.glory-chart-card,.clan-map-wrap,.account,.admin-intro,.login-card,#view-login .card{background:var(--card);border-color:var(--line);box-shadow:0 8px 28px #0003}
+.card,.panel,.guild-card,.stat,.account{border-radius:18px}
+.btn.primary,.btn-gold,.launch-btn,#lg-submit-btn,.nav-btn.active,.tab.active,.sumx-pop-btn.ok{background:var(--grad);color:#142016}
+.nav,.avatar-menu,.modal,.notice-modal,.sumx-pop-card,.dialog,.login-card{background:#1a241e;border-color:var(--line2)}
+.btn,.tb-nav-chip,.sq-chip,.sq-mini-btn,.gc-pill-btn,.ref,.ftab,.corner-btn,.ch-sync-btn{background:#253129;border-color:var(--line);color:var(--text)}
+.btn:hover,.gc-pill-btn:hover,.ftab.active,.sq-chip.active{border-color:var(--cyan);color:var(--cyan)}
+.gc-bots-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.gc-bot-tile{background:#18221b;border:1px solid var(--line);border-radius:14px;padding:13px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.gc-bot-top{display:flex;align-items:center;gap:9px;width:100%;min-width:0}
+.bot-symbol{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:10px;background:#30452b;color:#c9f68f;font-weight:800}
+.gc-bot-top .bn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:750}
+.gc-bot-btm{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;width:100%;border-top:1px solid var(--line);padding-top:9px;color:var(--dim);font-size:11px}
+.dotpill{border-radius:20px;padding:4px 8px}
+.account-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.account{padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.account .acc-top{gap:8px}.account .acc-stats{display:flex;gap:7px;flex-wrap:wrap}
+.account .acc-stats span{background:#253129;border:1px solid var(--line);border-radius:8px;padding:5px 8px}
+.account .acc-actions{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+@media(max-width:480px){.gc-bots-row,.account-list{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
